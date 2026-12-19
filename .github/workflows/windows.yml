@@ -1,0 +1,30 @@
+name: Build Windows
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.13'
+      - name: Test cards and saved progress
+        run: python -m unittest -v
+      - name: Build and check executable
+        run: python build_windows.py --ci
+      - uses: actions/upload-artifact@v7
+        with:
+          name: Verbs-Win11
+          if-no-files-found: error
+          path: |
+            Verbs.exe
+            cards/*.json
+            README.md
