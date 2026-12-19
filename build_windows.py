@@ -53,8 +53,8 @@ $shortcut.Save()
 if __name__ == "__main__":
     if sys.platform != "win32":
         sys.exit("Сборка доступна на Windows.")
-    subprocess.run([sys.executable, str(HERE / "verbs.py"), "--check"], check=True)
+    subprocess.run([sys.executable, str(HERE / "verbs.py"), "--smoke"], check=True)
     build()
-    subprocess.run([str(OUTPUT), "--check"], cwd=HERE, check=True, timeout=90)
+    subprocess.run([str(OUTPUT), "--smoke"], cwd=HERE, check=True, timeout=90)
     if "--ci" not in sys.argv:
         shortcut()

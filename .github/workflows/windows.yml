@@ -27,4 +27,7 @@ jobs:
           path: |
             Verbs.exe
             cards/*.json
+            cards/*.txt
+            cards/*.csv
+            cards/*.tsv
             README.md

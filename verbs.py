@@ -13,44 +13,94 @@ SAVE_FILE = BASE / "progress.json"
 VERB_KEY = "irregular_verbs"
 
 
-def load_cards(directory):
-    global VERBS, IPA, EXAMPLES, WORDS, CARDS
-    words, ipa, examples, decks = {}, {}, {}, {}
-    for key in (VERB_KEY, "A1", "A2", "B1"):
-        path = directory / (key + ".json")
-        def field(row, name):
-            value = row.get(name) if isinstance(row, dict) else None
-            if not isinstance(value, str) or not value.strip():
-                raise ValueError(f"{path.name}, карточка {index}: проверьте поле {name}")
+import csv
+import io
+
+FORMATS = {".json", ".txt", ".csv", ".tsv"}
+PAGE_SIZE = 5
+
+
+def read_deck(path):
+    text = path.read_text(encoding="utf-8-sig")
+    if path.suffix.lower() == ".json":
+        rows = json.loads(text)
+    else:
+        first = next((s for s in text.splitlines() if s.strip()), "")
+        delimiter = next((d for d in ("\t", ";", "|") if d in first), ",")
+        rows = []
+        reader = csv.reader(io.StringIO(text), delimiter=delimiter, strict=True)
+        for values in reader:
+            values = [v.strip() for v in values]
+            if not any(values):
+                continue
+            if not rows and [v.lower() for v in values] in (["word","ipa","translation"],["word","translation"]):
+                continue
+            if len(values)==2:
+                values.insert(1,"")
+            if len(values)!=3:
+                raise ValueError(f"Строка {reader.line_num}: ожидается слово;транскрипция;перевод")
+            rows.append(dict(zip(("word","ipa","translation"),values)))
+    if not isinstance(rows,list) or not rows:
+        raise ValueError("Нужен непустой список карточек")
+    is_verb = isinstance(rows[0],dict) and "forms" in rows[0]
+    deck, sounds, phrases = {}, {}, {}
+    for index,row in enumerate(rows,1):
+        def field(obj, name):
+            value = obj.get(name) if isinstance(obj,dict) else None
+            if not isinstance(value,str) or not value.strip():
+                raise ValueError(f"Карточка {index}: проверьте поле {name}")
             return value.strip()
+        translation = field(row,"translation")
+        if is_verb:
+            forms = row.get("forms")
+            if not isinstance(forms,list) or len(forms)!=3:
+                raise ValueError(f"Карточка {index}: нужны три формы")
+            card = [field(form,"word") for form in forms]+[translation]
+            sounds[card[0]] = tuple(field(form,"ipa") for form in forms)
+            phrases[card[0]] = tuple(tuple(field(form,k) for k in
+                ("meaning","example","example_ru")) for form in forms)
+        else:
+            word = field(row,"word")
+            sound = field(row,"ipa") if path.suffix.lower()==".json" else row["ipa"]
+            card = (word,sound,translation)
+        if card[0] in deck:
+            raise ValueError(f"Карточка {index}: повторяется {card[0]}")
+        deck[card[0]] = card
+    return deck,sounds,phrases
+
+
+def load_cards(directory, *, tolerant=False):
+    global CARDS, SOUNDS, PHRASES, FILES, ISSUES, VERBS, WORDS, IPA, EXAMPLES, DIRECTORY
+    decks, sounds, phrases, files, issues = {}, {}, {}, {}, {}
+    directory = Path(directory)
+    paths = sorted((p for p in directory.iterdir() if p.is_file()),
+                   key=lambda p: (p.stem not in ("A1","A2","B1"),p.name.casefold()))
+    for path in paths:
+        key = path.stem if path.suffix.lower()==".json" else "file/" + path.name
+        if key in files:
+            key = path.name
+            while key in files:
+                key += "#"
+        files[key] = path.name
+        if path.suffix.lower() not in FORMATS:
+            issues[key] = "Поддерживаются JSON, TXT, CSV и TSV"
+            continue
         try:
-            rows = json.loads(path.read_text(encoding="utf-8-sig"))
-        except json.JSONDecodeError as e:
-            raise ValueError(f"{path.name}, строка {e.lineno}, позиция {e.colno}: {e.msg}") from e
-        if not isinstance(rows, list) or not rows:
-            raise ValueError(f"{path.name}: нужен непустой список карточек.")
-        deck = decks[key] = {}
-        for index, row in enumerate(rows, 1):
-            translation = field(row,"translation")
-            if key == VERB_KEY:
-                forms = row.get("forms")
-                if not isinstance(forms,list) or len(forms)!=3:
-                    raise ValueError(f"{path.name}, карточка {index}: нужны три формы.")
-                card = [field(form,"word") for form in forms] + [translation]
-                ipa[card[0]] = tuple(field(form,"ipa") for form in forms)
-                examples[card[0]] = tuple(tuple(field(form,k) for k in
-                    ("meaning","example","example_ru")) for form in forms)
-            else:
-                card = (field(row,"word"),field(row,"ipa"),translation)
-            if card[0] in deck:
-                raise ValueError(f"{path.name}: повторяется {card[0]}")
-            deck[card[0]] = card
-        if key != VERB_KEY:
-            words[key] = list(deck.values())
-    if len(decks[VERB_KEY]) < 30:
-        raise ValueError("Для общего теста необходимо минимум 30 глаголов.")
-    VERBS, IPA, EXAMPLES = list(decks[VERB_KEY].values()), ipa, examples
-    WORDS, CARDS = words, decks
+            deck,ipa,examples = read_deck(path)
+            if key==VERB_KEY and not ipa:
+                raise ValueError("Для irregular_verbs.json нужен формат с тремя формами")
+            decks[key] = deck
+            if ipa:
+                sounds[key],phrases[key] = ipa,examples
+        except (OSError,ValueError,csv.Error) as error:
+            if not tolerant:
+                raise ValueError(f"{path.name}: {error}") from error
+            issues[key] = str(error)
+    DIRECTORY = directory
+    CARDS,SOUNDS,PHRASES,FILES,ISSUES = decks,sounds,phrases,files,issues
+    VERBS = list(decks.get(VERB_KEY,{}).values())
+    IPA,EXAMPLES = sounds.get(VERB_KEY,{}),phrases.get(VERB_KEY,{})
+    WORDS = {k:list(d.values()) for k,d in decks.items() if k not in sounds}
 
 
 def correct(verb, past, participle):
@@ -69,7 +119,7 @@ MINT, CORAL, DARK = "#8FEEBE", "#FF9287", "#17141F"
 
 
 def fresh(key):
-    return dict(order=random.sample(list(CARDS[key]), len(CARDS[key])), part_size=10,
+    return dict(order=random.sample(list(CARDS[key]), len(CARDS[key])), part_size=min(10,len(CARDS[key])),
                 current_part=1, started=False, known=[], passed=[], sessions={}, results=[])
 
 
@@ -80,6 +130,8 @@ def groups(state):
 
 def validate(data):
     for key, cards in CARDS.items():
+        if key in ISSUES:
+            continue
         state = data[key]
         if sorted(state["order"]) != sorted(cards) or not 1 <= state["part_size"] <= len(cards):
             raise ValueError("Не совпадает список карточек или размер части")
@@ -107,7 +159,7 @@ def validate(data):
             q = record.get("quiz")
             if q:
                 mode = q["mode"]
-                if key != VERB_KEY or mode not in ("question","feedback","failed","passed","summary"):
+                if key not in SOUNDS or mode not in ("question","feedback","failed","passed","summary"):
                     raise ValueError("Неверный режим теста")
                 pool = q["questions"]
                 if (not pool or not set(pool) <= cards.keys() or not 0 <= q["index"] <= len(pool)
@@ -119,7 +171,7 @@ def validate(data):
 
 
 class Progress:
-    def __init__(self, path):
+    def __init__(self, path, *, tolerant=False):
         self.path = Path(path)
         self.original = self.path.read_bytes() if self.path.exists() else None
         if self.original is None:
@@ -127,12 +179,22 @@ class Progress:
             self.save()
         else:
             self.data = json.loads(self.original)
+            if not isinstance(self.data,dict):
+                raise ValueError("Неверный формат progress.json")
             # Новые карточки добавляем в конец, не сдвигая изученные части.
             changed = False
             for key, deck in CARDS.items():
+                if key not in self.data:
+                    self.data[key] = fresh(key)
+                    changed = True
+                    continue
                 state = self.data[key]
                 order = state["order"]
-                if not isinstance(order,list) or not order or not set(order) <= deck.keys():
+                changed_type = key not in SOUNDS and any(r.get("quiz") for r in state["sessions"].values())
+                if changed_type or not isinstance(order,list) or not order or not set(order) <= deck.keys():
+                    if tolerant:
+                        ISSUES[key] = "Изменён состав колоды. Верните исходные слова или сбросьте её прогресс."
+                        continue
                     raise ValueError(f"{key}: верните исходные названия удалённых или переименованных карточек.")
                 added = [name for name in deck if name not in order]
                 if added:
@@ -207,16 +269,32 @@ class Trainer:
         root.bind("<Tab>", self.tab)
         root.bind("<space>", self.flip)
         root.bind("<Escape>", self.escape)
-        for number in (1, 2, 3):
+        self.page = 0
+        root.bind("<F5>",lambda e:self.refresh())
+        root.bind("<MouseWheel>",lambda e:self.move_page(-1 if e.delta>0 else 1))
+        root.bind("<Prior>",lambda e:self.move_page(-1))
+        root.bind("<Next>",lambda e:self.move_page(1))
+        for number in range(1,PAGE_SIZE+1):
             root.bind(str(number), lambda event, n=number: self.choose_number(n))
 
     def choose_number(self, number):
         if self.section == "home" and number in (1, 2):
             self.select("verbs" if number == 1 else "levels")
         elif self.section == "levels":
-            self.choose_level(list(WORDS)[number-1])
+            keys = self.page_items()
+            if 1 <= number <= len(keys):
+                self.choose_level(keys[number-1])
 
     def choose_level(self, level):
+        if level in ISSUES:
+            if level in CARDS:
+                if not messagebox.askyesno(FILES[level],ISSUES[level]+"\nСбросить прогресс только этой колоды?",parent=self.root):
+                    return
+                self.store.data[level] = fresh(level)
+                del ISSUES[level]
+            else:
+                messagebox.showerror(FILES[level],ISSUES[level],parent=self.root)
+                return
         self.open_category(level)
 
     def levels(self):
@@ -224,11 +302,16 @@ class Trainer:
 
     def select(self, section):
         if section == "verbs":
-            self.open_category(VERB_KEY)
+            if VERB_KEY in FILES:
+                self.choose_level(VERB_KEY)
+            else:
+                self.levels()
             return
         self.write()
         self.section = section
         self.root.focus_set()
+        if section=="levels":
+            self.refresh()
         self.draw()
 
     def home(self):
@@ -290,7 +373,7 @@ class Trainer:
         picker = self.section=="picker"
         limit = len(self.parts) if picker else len(self.state["order"])
         value = self.inputs[0].get().strip()
-        if not value.isdecimal() or len(value)>3 or not 1 <= int(value) <= limit:
+        if not value.isdecimal() or len(value)>max(3,len(str(limit))) or not 1 <= int(value) <= limit:
             self.notice = f"Введите целое число от 1 до {limit}"
             self.draw()
             return
@@ -324,11 +407,11 @@ class Trainer:
 
     @property
     def title(self):
-        return "Неправильные глаголы" if self.level==VERB_KEY else "Слова · "+self.level
+        return "Неправильные глаголы" if self.level==VERB_KEY else FILES[self.level]
 
     def load_part(self):
         self.state.update(started=True, current_part=self.part+1)
-        self.section = "verbs" if self.level==VERB_KEY else "words"
+        self.section = "verbs" if self.level in SOUNDS else "words"
         ids = self.parts[self.part]
         self.record = self.state["sessions"].setdefault(str(self.part+1),
             dict(pending=[k for k in ids if k not in self.state["known"]],back=False,review=False))
@@ -341,7 +424,7 @@ class Trainer:
         if q:
             self.mode, self.general, self.good = q["mode"], q["general"], q["good"]
             self.index, self.errors = q["index"], q["errors"]
-            self.questions = [CARDS[VERB_KEY][k] for k in q["questions"]]
+            self.questions = [CARDS[self.level][k] for k in q["questions"]]
             for field, value in zip(self.inputs,q["inputs"]):
                 field.delete(0,"end")
                 field.insert(0,value)
@@ -402,8 +485,8 @@ class Trainer:
         if self.mode != "summary":
             self.previous = self.mode
         self.general = general
-        pool = VERBS if general else [CARDS[VERB_KEY][k] for k in self.parts[self.part]]
-        self.questions = random.sample(pool, 30 if general else len(pool))
+        pool = list(CARDS[self.level].values()) if general else [CARDS[self.level][k] for k in self.parts[self.part]]
+        self.questions = random.sample(pool, min(30,len(pool)) if general else len(pool))
         self.index = self.errors = 0
         self.ask()
 
@@ -539,8 +622,8 @@ class Trainer:
         self.text(0,-231,"Английский",42,TEXT,True)
         self.text(0,-175,"Что будем изучать?",21,MUTED)
         for x,key,title,sub,sample,colour,section in (
-            (-400,"1","Неправильные глаголы",f"Глаголов: {len(VERBS)}  ·  Карточки и тесты","  ·  ".join(VERBS[0][:3]),ACCENT,"verbs"),
-            (10,"2","Слова",f"A1  ·  A2  ·  B1    /    {sum(map(len, WORDS.values()))} слов","   ".join(WORDS["A1"][0][:2]),MINT,"levels")):
+            (-400,"1","Неправильные глаголы",f"Глаголов: {len(VERBS)}  ·  Карточки и тесты","  ·  ".join(VERBS[0][:3]) if VERBS else "Открыть список",ACCENT,"verbs"),
+            (10,"2","Все колоды",f"Файлов в cards: {len(FILES)}","Слова и свои наборы",MINT,"levels")):
             self.rect(x,-105,390,262,PANEL,22,LINE,lambda name=section:self.select(name))
             self.rect(x+24,-80,36,34,BG,8,LINE)
             self.text(x+42,-63,key,16,colour,True)
@@ -550,26 +633,77 @@ class Trainer:
             self.text(x+346,106,"→",25,colour,True)
         self.text(0,223,"Выберите раздел мышью или нажмите 1 или 2",16,MUTED)
 
+    def page_items(self):
+        offset = self.page*PAGE_SIZE
+        return list(FILES)[offset:offset+PAGE_SIZE]
+
+    def move_page(self, delta):
+        if self.section != "levels":
+            return
+        self.page = max(0,min(self.page+delta,(len(FILES)-1)//PAGE_SIZE))
+        self.draw()
+
+    def refresh(self):
+        if self.section!="levels" or not self.write():
+            return
+        previous = {k:globals()[k] for k in
+                    ("CARDS","SOUNDS","PHRASES","FILES","ISSUES","VERBS","WORDS","IPA","EXAMPLES","DIRECTORY")}
+        try:
+            load_cards(DIRECTORY, tolerant=True)
+            self.store = Progress(self.store.path, tolerant=True)
+        except (OSError,ValueError,TypeError,KeyError,IndexError,AttributeError) as error:
+            globals().update(previous)
+            messagebox.showerror("Не удалось обновить список",str(error),parent=self.root)
+            return
+        self.move_page(0)
+
+    def open_directory(self):
+        try:
+            os.startfile(str(DIRECTORY))
+        except OSError as error:
+            messagebox.showerror("Папка cards",str(error),parent=self.root)
+
     def draw_levels(self):
-        self.text(0,-214,"Выберите уровень",36,TEXT,True)
-        titles = ["Начальный", "Базовый", "Средний"]
-        for i,(level, cards) in enumerate(WORDS.items()):
-            y = -140 + i*130
-            done = len(self.store.data[level]["known"])
-            color = MINT if done == len(cards) else ACCENT
-            self.rect(-365,y,730,108,PANEL,18,LINE,lambda name=level:self.choose_level(name))
-            self.rect(-340,y+21,78,66,BG,12,LINE)
-            self.text(-301,y+54,level,26,color,True)
-            self.text(-232,y+37,titles[i],21,TEXT,True,"w")
-            self.text(260,y+37,f"Знаю {done} из {len(cards)}",16,MUTED,False,"e")
-            self.rect(-232,y+69,492,7,LINE,3)
-            if done:
-                self.rect(-232,y+69,492*done/len(cards),7,color,3)
-            self.text(313,y+54,"→",25,color,True)
-        self.text(0,292,"Выберите уровень мышью или нажмите 1, 2 или 3",16,MUTED)
+        if sys.platform == "win32":
+            self.button(-6,-327,198,"Открыть папку",self.open_directory,h=41)
+        self.text(-400,-236,"Все колоды",32,TEXT,True,"w")
+        self.button(205,-327,195,"Обновить  ·  F5",self.refresh,h=41)
+        self.text(400,-236,f"Файлов: {len(FILES)}",17,MUTED,False,"e")
+        if not FILES:
+            self.text(0,-20,"Добавьте файлы в папку cards",26,TEXT,True)
+            self.text(0,32,"Затем нажмите F5",18,ACCENT)
+        for i,key in enumerate(self.page_items()):
+            y = -191+i*86
+            error = ISSUES.get(key)
+            self.rect(-400,y,800,76,PANEL,14,LINE,lambda k=key:self.choose_level(k))
+            self.rect(-382,y+18,40,40,BG,8,LINE)
+            self.text(-362,y+38,str(i+1),17,ACCENT,True)
+            name = FILES[key]
+            short = name if len(name)<=44 else name[:30]+"…"+name[-12:]
+            self.text(-321,y+24,short,19,TEXT,True,"w",470)
+            if error:
+                self.text(-321,y+52,error[:70],14,CORAL,False,"w",547)
+                self.text(360,y+38,"Ошибка",16,CORAL,True,"e")
+            else:
+                total = len(CARDS[key])
+                done = len(self.store.data[key]["known"])
+                label = "Глаголы" if key in SOUNDS else "Слова"
+                self.text(-321,y+52,label,14,MUTED,False,"w")
+                self.rect(-219,y+49,335,6,LINE,3)
+                if done:
+                    self.rect(-219,y+49,335*done/total,6,ACCENT,3)
+                self.text(313,y+38,f"Знаю {done} из {total}",16,MINT if total==done else TEXT,True,"e")
+                self.text(360,y+38,"→",23,ACCENT,True)
+        pages = max(1,(len(FILES)+PAGE_SIZE-1)//PAGE_SIZE)
+        if self.page:
+            self.button(-400,251,148,"‹  Назад",lambda:self.move_page(-1),h=40)
+        if self.page+1<pages:
+            self.button(252,251,148,"Далее  ›",lambda:self.move_page(1),h=40)
+        self.text(0,271,f"Страница {self.page+1} из {pages}",16,MUTED)
+        self.text(0,321,"Выберите файл мышью или цифрой   ·   JSON, TXT, CSV, TSV",15,MUTED)
 
     def draw_overview(self):
-        self.text(0,-242,self.title,32,TEXT,True)
+        self.text(0,-242,self.title,32,TEXT,True,limit=750)
         total = len(self.state["order"])
         count = len(self.state["known"])
         self.rect(-350,-185,700,194,PANEL,20,LINE)
@@ -603,7 +737,7 @@ class Trainer:
 
     def draw_setup(self):
         picker = self.section=="picker"
-        self.text(0,-236,self.title,30,TEXT,True)
+        self.text(0,-236,self.title,30,TEXT,True,limit=750)
         self.rect(-400,-190,800,380,PANEL,22,LINE)
         self.text(0,-119,"Номер части" if picker else "Сколько слов в одной части?",28,TEXT,True)
         limit = len(self.parts) if picker else len(self.state["order"])
@@ -625,7 +759,7 @@ class Trainer:
     def draw_words(self):
         total = len(self.parts[self.part])
         done = total-len(self.pending)
-        self.text(-400,-249,f"{self.title}    ·    Часть {self.part+1} из {len(self.parts)}",19,TEXT,True,"w")
+        self.text(-400,-249,f"{self.title}    ·    Часть {self.part+1} из {len(self.parts)}",19,TEXT,True,"w",550)
         self.text(400,-249,f"Знаю {done} из {total}",17,TEXT,True,"e")
         self.rect(-400,-224,800,9,LINE,5)
         if done:
@@ -640,16 +774,16 @@ class Trainer:
             return
         word,ipa,translation = self.pending[0]
         if self.mode=="review":
-            self.text(0,-58,word,44,TEXT,True)
-            self.text(0,0,ipa,26,ACCENT)
+            self.text(0,-58,word,44,TEXT,True,limit=725)
+            self.text(0,0,ipa,26,ACCENT,limit=725)
             self.text(0,69,translation,33,TEXT,True,limit=725)
             self.button(-200,217,400,"Повторить карточку",self.study,ACCENT,"Enter",60)
             return
         if self.back:
             self.text(0,-12,translation,52,TEXT,True,limit=725)
         else:
-            self.text(0,-41,word,56,TEXT,True)
-            self.text(0,35,ipa,29,ACCENT)
+            self.text(0,-41 if ipa else -12,word,56,TEXT,True,limit=725)
+            self.text(0,35,ipa,29,ACCENT,limit=725)
         self.text(0,151,"↻   Показать слово" if self.back else "↻   Показать перевод",16,MUTED,True)
         self.draw_actions()
 
@@ -677,7 +811,7 @@ class Trainer:
             return
         if self.section=="overview":
             if self.level!=VERB_KEY:
-                self.button(238,-327,162,"Уровни",self.levels,h=41)
+                self.button(238,-327,162,"Все колоды",self.levels,h=41)
             self.draw_overview()
             return
         if self.section in ("settings","picker"):
@@ -691,7 +825,7 @@ class Trainer:
         learning = self.mode in ("study","review","ready")
         if learning:
             self.button(-119,-327,155,"Тест по части",self.start,h=41)
-            self.button(46,-327,177,"Общий тест · 30",lambda:self.start(True),h=41)
+            self.button(46,-327,177,f"Общий тест · {min(30,len(CARDS[self.level]))}",lambda:self.start(True),h=41)
             self.button(233,-327,167,f"Слов в части: {self.size}",self.open_settings,h=41)
         elif self.mode != "settings":
             self.text(400,-307,"Общий тест" if self.general else "Тест по части",18,ACCENT,True,"e")
@@ -726,9 +860,9 @@ class Trainer:
             self.text(-370,y-11,en,17,TEXT,True,"w")
             self.text(-370,y+13,ru,14,MUTED,False,"w",199)
             self.text(-153,y-13,verb[i],35,TEXT,True,"w",204)
-            self.text(-153,y+23,IPA[verb[0]][i],21,ACCENT,False,"w",204)
+            self.text(-153,y+23,SOUNDS[self.level][verb[0]][i],21,ACCENT,False,"w",204)
             if self.back:
-                gloss,phrase,meaning = EXAMPLES[verb[0]][i]
+                gloss,phrase,meaning = PHRASES[self.level][verb[0]][i]
                 self.text(74,y-24,gloss,20,ACCENT,True,"w",303)
                 self.text(74,y+2,phrase,16,TEXT,False,"w",303)
                 self.text(74,y+25,meaning,15,MUTED,False,"w",303)
@@ -740,15 +874,15 @@ class Trainer:
     def draw_panel(self):
         if self.mode in ("question","feedback","failed"):
             verb = self.questions[self.index]
-            self.text(0,-133,verb[0],39,TEXT,True)
-            self.text(0,-89,verb[3],20,ACCENT)
+            self.text(0,-133,verb[0],39,TEXT,True,limit=730)
+            self.text(0,-89,verb[3],20,ACCENT,limit=730)
             if self.mode=="question":
                 for i,label in enumerate(("Past Simple","Past Participle")):
                     x = -302+318*i
                     self.text(x,-24,label,17,TEXT,True,"w")
                     self.field(i,x,0,286)
                 help_text = "Для be напишите was/were в первом поле." if verb[0]=="be" else (
-                    "Ответьте на все 30 вопросов." if self.general else "При четвёртой ошибке часть нужно повторить.")
+                    "Ответьте на все вопросы." if self.general else "При четвёртой ошибке часть нужно повторить.")
                 self.text(0,119,self.notice or help_text,17,CORAL if self.notice else MUTED)
             else:
                 result = "Верно!" if self.good else ("Четвёртая ошибка" if self.mode=="failed" else "Ошибка")
@@ -776,7 +910,7 @@ class Trainer:
             "feedback": ("Вернуться к карточкам",self.resume,
                          "Результат" if self.index+1==len(self.questions) else "Следующий вопрос",self.proceed),
             "passed": ("Повторить часть",self.repeat,"К разделу" if last else "Следующая часть",self.next_part),
-            "summary": ("Вернуться к карточкам",self.resume,"Ещё 30 вопросов",lambda:self.start(True))}
+            "summary": ("Вернуться к карточкам",self.resume,"Повторить тест",lambda:self.start(True))}
         if self.mode=="failed":
             self.button(-200,217,400,"Повторить часть",self.repeat,ACCENT,"Enter",60)
             return
@@ -795,19 +929,20 @@ class Trainer:
 
 
 def main():
-    if "--check" in sys.argv:
-        load_cards(BASE/"cards")
+    if "--check" in sys.argv or "--smoke" in sys.argv:
+        load_cards(BASE/"cards", tolerant="--smoke" in sys.argv)
         return
     root = tk.Tk()
     try:
-        load_cards(BASE/"cards")
+        (BASE/"cards").mkdir(exist_ok=True)
+        load_cards(BASE/"cards",tolerant=True)
     except (OSError,ValueError) as error:
         root.withdraw()
         messagebox.showerror("Не удалось загрузить карточки",f"{error}\n\nПроверьте папку {BASE / 'cards'}",parent=root)
         root.destroy()
         return
     try:
-        store = Progress(SAVE_FILE)
+        store = Progress(SAVE_FILE,tolerant=True)
     except (OSError, ValueError, TypeError, KeyError, IndexError, AttributeError) as error:
         root.withdraw()
         messagebox.showerror("Не удалось открыть progress.json",
