@@ -1,0 +1,2342 @@
+[
+  {
+    "translation": "быть",
+    "forms": [
+      {
+        "word": "be",
+        "ipa": "/biː/",
+        "meaning": "быть",
+        "example": "I want to be a pilot.",
+        "example_ru": "Я хочу быть пилотом."
+      },
+      {
+        "word": "was/were",
+        "ipa": "/wɒz/, /wɜː/",
+        "meaning": "был, были",
+        "example": "I was at home. We were together.",
+        "example_ru": "Я был дома. Мы были вместе."
+      },
+      {
+        "word": "been",
+        "ipa": "/biːn/",
+        "meaning": "бывала",
+        "example": "She has been to Rome.",
+        "example_ru": "Она бывала в Риме."
+      }
+    ]
+  },
+  {
+    "translation": "становиться",
+    "forms": [
+      {
+        "word": "become",
+        "ipa": "/bɪˈkʌm/",
+        "meaning": "становиться",
+        "example": "I want to become a doctor.",
+        "example_ru": "Я хочу стать врачом."
+      },
+      {
+        "word": "became",
+        "ipa": "/bɪˈkeɪm/",
+        "meaning": "стал",
+        "example": "She became a doctor.",
+        "example_ru": "Она стала врачом."
+      },
+      {
+        "word": "become",
+        "ipa": "/bɪˈkʌm/",
+        "meaning": "стал",
+        "example": "He has become a pilot.",
+        "example_ru": "Он стал пилотом."
+      }
+    ]
+  },
+  {
+    "translation": "начинать",
+    "forms": [
+      {
+        "word": "begin",
+        "ipa": "/bɪˈɡɪn/",
+        "meaning": "начинать",
+        "example": "Let's begin the lesson.",
+        "example_ru": "Давайте начнём урок."
+      },
+      {
+        "word": "began",
+        "ipa": "/bɪˈɡæn/",
+        "meaning": "начал",
+        "example": "The lesson began at ten.",
+        "example_ru": "Урок начался в десять."
+      },
+      {
+        "word": "begun",
+        "ipa": "/bɪˈɡʌn/",
+        "meaning": "начался",
+        "example": "The film has begun.",
+        "example_ru": "Фильм начался."
+      }
+    ]
+  },
+  {
+    "translation": "сгибать",
+    "forms": [
+      {
+        "word": "bend",
+        "ipa": "/bend/",
+        "meaning": "сгибать",
+        "example": "Bend your knees.",
+        "example_ru": "Согни колени."
+      },
+      {
+        "word": "bent",
+        "ipa": "/bent/",
+        "meaning": "согнул",
+        "example": "He bent the wire.",
+        "example_ru": "Он согнул проволоку."
+      },
+      {
+        "word": "bent",
+        "ipa": "/bent/",
+        "meaning": "согнул",
+        "example": "I have bent the wire.",
+        "example_ru": "Я согнул проволоку."
+      }
+    ]
+  },
+  {
+    "translation": "держать пари",
+    "forms": [
+      {
+        "word": "bet",
+        "ipa": "/bet/",
+        "meaning": "держать пари",
+        "example": "Don't bet on it.",
+        "example_ru": "Не ставь на это."
+      },
+      {
+        "word": "bet",
+        "ipa": "/bet/",
+        "meaning": "поспорил",
+        "example": "We bet on the race yesterday.",
+        "example_ru": "Вчера мы сделали ставки на гонку."
+      },
+      {
+        "word": "bet",
+        "ipa": "/bet/",
+        "meaning": "поспорили",
+        "example": "We have bet on the result.",
+        "example_ru": "Мы поспорили об исходе игры."
+      }
+    ]
+  },
+  {
+    "translation": "кусать",
+    "forms": [
+      {
+        "word": "bite",
+        "ipa": "/baɪt/",
+        "meaning": "кусать",
+        "example": "Dogs can bite.",
+        "example_ru": "Собаки могут укусить."
+      },
+      {
+        "word": "bit",
+        "ipa": "/bɪt/",
+        "meaning": "укусил",
+        "example": "A dog bit me yesterday.",
+        "example_ru": "Вчера меня укусила собака."
+      },
+      {
+        "word": "bitten",
+        "ipa": "/ˈbɪtən/",
+        "meaning": "укусила",
+        "example": "A dog has bitten me.",
+        "example_ru": "Меня укусила собака."
+      }
+    ]
+  },
+  {
+    "translation": "дуть",
+    "forms": [
+      {
+        "word": "blow",
+        "ipa": "/bləʊ/",
+        "meaning": "дуть",
+        "example": "Blow out the candles.",
+        "example_ru": "Задуй свечи."
+      },
+      {
+        "word": "blew",
+        "ipa": "/bluː/",
+        "meaning": "дул",
+        "example": "A cold wind blew all night.",
+        "example_ru": "Всю ночь дул холодный ветер."
+      },
+      {
+        "word": "blown",
+        "ipa": "/bləʊn/",
+        "meaning": "дул",
+        "example": "The wind has blown all night.",
+        "example_ru": "Ветер дул всю ночь."
+      }
+    ]
+  },
+  {
+    "translation": "ломать",
+    "forms": [
+      {
+        "word": "break",
+        "ipa": "/breɪk/",
+        "meaning": "ломать",
+        "example": "Don't break the glass.",
+        "example_ru": "Не разбей стакан."
+      },
+      {
+        "word": "broke",
+        "ipa": "/brəʊk/",
+        "meaning": "сломал",
+        "example": "I broke my watch.",
+        "example_ru": "Я сломал часы."
+      },
+      {
+        "word": "broken",
+        "ipa": "/ˈbrəʊkən/",
+        "meaning": "сломал",
+        "example": "I have broken my phone.",
+        "example_ru": "Я сломал телефон."
+      }
+    ]
+  },
+  {
+    "translation": "приносить",
+    "forms": [
+      {
+        "word": "bring",
+        "ipa": "/brɪŋ/",
+        "meaning": "приносить",
+        "example": "Bring your book.",
+        "example_ru": "Принеси свою книгу."
+      },
+      {
+        "word": "brought",
+        "ipa": "/brɔːt/",
+        "meaning": "принёс",
+        "example": "She brought some tea.",
+        "example_ru": "Она принесла чай."
+      },
+      {
+        "word": "brought",
+        "ipa": "/brɔːt/",
+        "meaning": "принесла",
+        "example": "She has brought tea.",
+        "example_ru": "Она принесла чай."
+      }
+    ]
+  },
+  {
+    "translation": "строить",
+    "forms": [
+      {
+        "word": "build",
+        "ipa": "/bɪld/",
+        "meaning": "строить",
+        "example": "Let's build a house.",
+        "example_ru": "Давай построим дом."
+      },
+      {
+        "word": "built",
+        "ipa": "/bɪlt/",
+        "meaning": "построил",
+        "example": "They built a school.",
+        "example_ru": "Они построили школу."
+      },
+      {
+        "word": "built",
+        "ipa": "/bɪlt/",
+        "meaning": "построили",
+        "example": "They have built a bridge.",
+        "example_ru": "Они построили мост."
+      }
+    ]
+  },
+  {
+    "translation": "покупать",
+    "forms": [
+      {
+        "word": "buy",
+        "ipa": "/baɪ/",
+        "meaning": "покупать",
+        "example": "I need to buy bread.",
+        "example_ru": "Мне нужно купить хлеб."
+      },
+      {
+        "word": "bought",
+        "ipa": "/bɔːt/",
+        "meaning": "купил",
+        "example": "I bought a bike.",
+        "example_ru": "Я купил велосипед."
+      },
+      {
+        "word": "bought",
+        "ipa": "/bɔːt/",
+        "meaning": "купил",
+        "example": "I have bought a ticket.",
+        "example_ru": "Я купил билет."
+      }
+    ]
+  },
+  {
+    "translation": "ловить",
+    "forms": [
+      {
+        "word": "catch",
+        "ipa": "/kætʃ/",
+        "meaning": "ловить",
+        "example": "Catch the ball!",
+        "example_ru": "Лови мяч!"
+      },
+      {
+        "word": "caught",
+        "ipa": "/kɔːt/",
+        "meaning": "поймал",
+        "example": "He caught the ball.",
+        "example_ru": "Он поймал мяч."
+      },
+      {
+        "word": "caught",
+        "ipa": "/kɔːt/",
+        "meaning": "поймал",
+        "example": "He has caught a fish.",
+        "example_ru": "Он поймал рыбу."
+      }
+    ]
+  },
+  {
+    "translation": "выбирать",
+    "forms": [
+      {
+        "word": "choose",
+        "ipa": "/tʃuːz/",
+        "meaning": "выбирать",
+        "example": "Choose a colour.",
+        "example_ru": "Выбери цвет."
+      },
+      {
+        "word": "chose",
+        "ipa": "/tʃəʊz/",
+        "meaning": "выбрал",
+        "example": "I chose blue.",
+        "example_ru": "Я выбрал синий."
+      },
+      {
+        "word": "chosen",
+        "ipa": "/ˈtʃəʊzən/",
+        "meaning": "выбрали",
+        "example": "We have chosen a name.",
+        "example_ru": "Мы выбрали имя."
+      }
+    ]
+  },
+  {
+    "translation": "приходить",
+    "forms": [
+      {
+        "word": "come",
+        "ipa": "/kʌm/",
+        "meaning": "приходить",
+        "example": "Come here.",
+        "example_ru": "Иди сюда."
+      },
+      {
+        "word": "came",
+        "ipa": "/keɪm/",
+        "meaning": "пришёл",
+        "example": "He came home late.",
+        "example_ru": "Он пришёл домой поздно."
+      },
+      {
+        "word": "come",
+        "ipa": "/kʌm/",
+        "meaning": "пришли",
+        "example": "My friends have come to visit.",
+        "example_ru": "Мои друзья пришли в гости."
+      }
+    ]
+  },
+  {
+    "translation": "стоить",
+    "forms": [
+      {
+        "word": "cost",
+        "ipa": "/kɒst/",
+        "meaning": "стоить",
+        "example": "How much does it cost?",
+        "example_ru": "Сколько это стоит?"
+      },
+      {
+        "word": "cost",
+        "ipa": "/kɒst/",
+        "meaning": "стоил",
+        "example": "It cost ten pounds last year.",
+        "example_ru": "В прошлом году это стоило десять фунтов."
+      },
+      {
+        "word": "cost",
+        "ipa": "/kɒst/",
+        "meaning": "обошлась",
+        "example": "The trip has cost us a lot.",
+        "example_ru": "Поездка дорого нам обошлась."
+      }
+    ]
+  },
+  {
+    "translation": "резать",
+    "forms": [
+      {
+        "word": "cut",
+        "ipa": "/kʌt/",
+        "meaning": "резать",
+        "example": "Cut the apple in half.",
+        "example_ru": "Разрежь яблоко пополам."
+      },
+      {
+        "word": "cut",
+        "ipa": "/kʌt/",
+        "meaning": "разрезал",
+        "example": "I cut the cake yesterday.",
+        "example_ru": "Вчера я разрезал торт."
+      },
+      {
+        "word": "cut",
+        "ipa": "/kʌt/",
+        "meaning": "разрезал",
+        "example": "I have cut the cake.",
+        "example_ru": "Я разрезал торт."
+      }
+    ]
+  },
+  {
+    "translation": "делать",
+    "forms": [
+      {
+        "word": "do",
+        "ipa": "/duː/",
+        "meaning": "делать",
+        "example": "I can do it.",
+        "example_ru": "Я могу это сделать."
+      },
+      {
+        "word": "did",
+        "ipa": "/dɪd/",
+        "meaning": "сделал",
+        "example": "I did it yesterday.",
+        "example_ru": "Я сделал это вчера."
+      },
+      {
+        "word": "done",
+        "ipa": "/dʌn/",
+        "meaning": "сделал",
+        "example": "I have done my homework.",
+        "example_ru": "Я сделал домашнее задание."
+      }
+    ]
+  },
+  {
+    "translation": "рисовать",
+    "forms": [
+      {
+        "word": "draw",
+        "ipa": "/drɔː/",
+        "meaning": "рисовать",
+        "example": "Draw a circle.",
+        "example_ru": "Нарисуй круг."
+      },
+      {
+        "word": "drew",
+        "ipa": "/druː/",
+        "meaning": "нарисовал",
+        "example": "He drew a cat.",
+        "example_ru": "Он нарисовал кота."
+      },
+      {
+        "word": "drawn",
+        "ipa": "/drɔːn/",
+        "meaning": "нарисовала",
+        "example": "She has drawn a map.",
+        "example_ru": "Она нарисовала карту."
+      }
+    ]
+  },
+  {
+    "translation": "пить",
+    "forms": [
+      {
+        "word": "drink",
+        "ipa": "/drɪŋk/",
+        "meaning": "пить",
+        "example": "Drink some water.",
+        "example_ru": "Выпей воды."
+      },
+      {
+        "word": "drank",
+        "ipa": "/dræŋk/",
+        "meaning": "выпил",
+        "example": "I drank some juice.",
+        "example_ru": "Я выпил сока."
+      },
+      {
+        "word": "drunk",
+        "ipa": "/drʌŋk/",
+        "meaning": "выпил",
+        "example": "He has drunk all the milk.",
+        "example_ru": "Он выпил всё молоко."
+      }
+    ]
+  },
+  {
+    "translation": "водить машину",
+    "forms": [
+      {
+        "word": "drive",
+        "ipa": "/draɪv/",
+        "meaning": "водить машину",
+        "example": "Can you drive a car?",
+        "example_ru": "Ты умеешь водить машину?"
+      },
+      {
+        "word": "drove",
+        "ipa": "/drəʊv/",
+        "meaning": "вёл машину",
+        "example": "She drove us home.",
+        "example_ru": "Она отвезла нас домой."
+      },
+      {
+        "word": "driven",
+        "ipa": "/ˈdrɪvən/",
+        "meaning": "водил",
+        "example": "I have driven this car before.",
+        "example_ru": "Я уже водил эту машину."
+      }
+    ]
+  },
+  {
+    "translation": "есть",
+    "forms": [
+      {
+        "word": "eat",
+        "ipa": "/iːt/",
+        "meaning": "есть",
+        "example": "Let's eat together.",
+        "example_ru": "Давай поедим вместе."
+      },
+      {
+        "word": "ate",
+        "ipa": "/eɪt/",
+        "meaning": "съел",
+        "example": "He ate an apple.",
+        "example_ru": "Он съел яблоко."
+      },
+      {
+        "word": "eaten",
+        "ipa": "/ˈiːtən/",
+        "meaning": "пообедали",
+        "example": "We have eaten lunch.",
+        "example_ru": "Мы пообедали."
+      }
+    ]
+  },
+  {
+    "translation": "падать",
+    "forms": [
+      {
+        "word": "fall",
+        "ipa": "/fɔːl/",
+        "meaning": "падать",
+        "example": "Be careful not to fall.",
+        "example_ru": "Смотри не упади."
+      },
+      {
+        "word": "fell",
+        "ipa": "/fel/",
+        "meaning": "упал",
+        "example": "I fell on the ice.",
+        "example_ru": "Я упал на льду."
+      },
+      {
+        "word": "fallen",
+        "ipa": "/ˈfɔːlən/",
+        "meaning": "опали",
+        "example": "The leaves have fallen.",
+        "example_ru": "Листья опали."
+      }
+    ]
+  },
+  {
+    "translation": "кормить",
+    "forms": [
+      {
+        "word": "feed",
+        "ipa": "/fiːd/",
+        "meaning": "кормить",
+        "example": "Please feed the dog.",
+        "example_ru": "Пожалуйста, покорми собаку."
+      },
+      {
+        "word": "fed",
+        "ipa": "/fed/",
+        "meaning": "покормил",
+        "example": "She fed the birds.",
+        "example_ru": "Она покормила птиц."
+      },
+      {
+        "word": "fed",
+        "ipa": "/fed/",
+        "meaning": "покормил",
+        "example": "I have fed the cat.",
+        "example_ru": "Я покормил кота."
+      }
+    ]
+  },
+  {
+    "translation": "чувствовать",
+    "forms": [
+      {
+        "word": "feel",
+        "ipa": "/fiːl/",
+        "meaning": "чувствовать",
+        "example": "I feel better.",
+        "example_ru": "Мне лучше."
+      },
+      {
+        "word": "felt",
+        "ipa": "/felt/",
+        "meaning": "чувствовал",
+        "example": "I felt tired yesterday.",
+        "example_ru": "Вчера я чувствовал усталость."
+      },
+      {
+        "word": "felt",
+        "ipa": "/felt/",
+        "meaning": "чувствую",
+        "example": "I have felt tired all day.",
+        "example_ru": "Весь день я чувствую усталость."
+      }
+    ]
+  },
+  {
+    "translation": "драться",
+    "forms": [
+      {
+        "word": "fight",
+        "ipa": "/faɪt/",
+        "meaning": "драться",
+        "example": "Don't fight.",
+        "example_ru": "Не деритесь."
+      },
+      {
+        "word": "fought",
+        "ipa": "/fɔːt/",
+        "meaning": "дрался",
+        "example": "The boys fought yesterday.",
+        "example_ru": "Вчера мальчики подрались."
+      },
+      {
+        "word": "fought",
+        "ipa": "/fɔːt/",
+        "meaning": "дрались",
+        "example": "They have fought before.",
+        "example_ru": "Они и раньше дрались."
+      }
+    ]
+  },
+  {
+    "translation": "находить",
+    "forms": [
+      {
+        "word": "find",
+        "ipa": "/faɪnd/",
+        "meaning": "находить",
+        "example": "Help me find my keys.",
+        "example_ru": "Помоги мне найти ключи."
+      },
+      {
+        "word": "found",
+        "ipa": "/faʊnd/",
+        "meaning": "нашёл",
+        "example": "I found a coin.",
+        "example_ru": "Я нашёл монету."
+      },
+      {
+        "word": "found",
+        "ipa": "/faʊnd/",
+        "meaning": "нашёл",
+        "example": "I have found my keys.",
+        "example_ru": "Я нашёл свои ключи."
+      }
+    ]
+  },
+  {
+    "translation": "летать",
+    "forms": [
+      {
+        "word": "fly",
+        "ipa": "/flaɪ/",
+        "meaning": "летать",
+        "example": "Birds can fly.",
+        "example_ru": "Птицы умеют летать."
+      },
+      {
+        "word": "flew",
+        "ipa": "/fluː/",
+        "meaning": "летал",
+        "example": "We flew to Rome.",
+        "example_ru": "Мы полетели в Рим."
+      },
+      {
+        "word": "flown",
+        "ipa": "/fləʊn/",
+        "meaning": "летала",
+        "example": "She has flown to Paris twice.",
+        "example_ru": "Она дважды летала в Париж."
+      }
+    ]
+  },
+  {
+    "translation": "забывать",
+    "forms": [
+      {
+        "word": "forget",
+        "ipa": "/fəˈɡet/",
+        "meaning": "забывать",
+        "example": "Don't forget your bag.",
+        "example_ru": "Не забудь сумку."
+      },
+      {
+        "word": "forgot",
+        "ipa": "/fəˈɡɒt/",
+        "meaning": "забыл",
+        "example": "I forgot his name.",
+        "example_ru": "Я забыл его имя."
+      },
+      {
+        "word": "forgotten",
+        "ipa": "/fəˈɡɒtən/",
+        "meaning": "забыл",
+        "example": "I have forgotten my password.",
+        "example_ru": "Я забыл пароль."
+      }
+    ]
+  },
+  {
+    "translation": "прощать",
+    "forms": [
+      {
+        "word": "forgive",
+        "ipa": "/fəˈɡɪv/",
+        "meaning": "прощать",
+        "example": "Please forgive me.",
+        "example_ru": "Пожалуйста, прости меня."
+      },
+      {
+        "word": "forgave",
+        "ipa": "/fəˈɡeɪv/",
+        "meaning": "простил",
+        "example": "She forgave him.",
+        "example_ru": "Она его простила."
+      },
+      {
+        "word": "forgiven",
+        "ipa": "/fəˈɡɪvən/",
+        "meaning": "простил",
+        "example": "He has forgiven me.",
+        "example_ru": "Он меня простил."
+      }
+    ]
+  },
+  {
+    "translation": "замерзать",
+    "forms": [
+      {
+        "word": "freeze",
+        "ipa": "/friːz/",
+        "meaning": "замерзать",
+        "example": "Water can freeze.",
+        "example_ru": "Вода может замёрзнуть."
+      },
+      {
+        "word": "froze",
+        "ipa": "/frəʊz/",
+        "meaning": "замёрз",
+        "example": "The river froze in January.",
+        "example_ru": "Река замёрзла в январе."
+      },
+      {
+        "word": "frozen",
+        "ipa": "/ˈfrəʊzən/",
+        "meaning": "замёрзло",
+        "example": "The lake has frozen.",
+        "example_ru": "Озеро замёрзло."
+      }
+    ]
+  },
+  {
+    "translation": "получать",
+    "forms": [
+      {
+        "word": "get",
+        "ipa": "/ɡet/",
+        "meaning": "получать",
+        "example": "I want to get a reply.",
+        "example_ru": "Я хочу получить ответ."
+      },
+      {
+        "word": "got",
+        "ipa": "/ɡɒt/",
+        "meaning": "получил",
+        "example": "I got your letter.",
+        "example_ru": "Я получил твоё письмо."
+      },
+      {
+        "word": "got",
+        "ipa": "/ɡɒt/",
+        "meaning": "получила",
+        "example": "She has got a reply.",
+        "example_ru": "Она получила ответ."
+      }
+    ]
+  },
+  {
+    "translation": "давать",
+    "forms": [
+      {
+        "word": "give",
+        "ipa": "/ɡɪv/",
+        "meaning": "давать",
+        "example": "Give me a minute.",
+        "example_ru": "Дай мне минуту."
+      },
+      {
+        "word": "gave",
+        "ipa": "/ɡeɪv/",
+        "meaning": "дал",
+        "example": "He gave me a pen.",
+        "example_ru": "Он дал мне ручку."
+      },
+      {
+        "word": "given",
+        "ipa": "/ˈɡɪvən/",
+        "meaning": "дал",
+        "example": "He has given me a book.",
+        "example_ru": "Он дал мне книгу."
+      }
+    ]
+  },
+  {
+    "translation": "идти, ехать",
+    "forms": [
+      {
+        "word": "go",
+        "ipa": "/ɡəʊ/",
+        "meaning": "идти, ехать",
+        "example": "Let's go home.",
+        "example_ru": "Пойдём домой."
+      },
+      {
+        "word": "went",
+        "ipa": "/went/",
+        "meaning": "пошёл, поехал",
+        "example": "We went to the park.",
+        "example_ru": "Мы пошли в парк."
+      },
+      {
+        "word": "gone",
+        "ipa": "/ɡɒn/",
+        "meaning": "ушла",
+        "example": "She has gone home.",
+        "example_ru": "Она ушла домой."
+      }
+    ]
+  },
+  {
+    "translation": "расти",
+    "forms": [
+      {
+        "word": "grow",
+        "ipa": "/ɡrəʊ/",
+        "meaning": "расти",
+        "example": "Trees grow slowly.",
+        "example_ru": "Деревья растут медленно."
+      },
+      {
+        "word": "grew",
+        "ipa": "/ɡruː/",
+        "meaning": "вырос",
+        "example": "The plant grew fast.",
+        "example_ru": "Растение быстро росло."
+      },
+      {
+        "word": "grown",
+        "ipa": "/ɡrəʊn/",
+        "meaning": "подросло",
+        "example": "The tree has grown taller.",
+        "example_ru": "Дерево подросло."
+      }
+    ]
+  },
+  {
+    "translation": "висеть",
+    "forms": [
+      {
+        "word": "hang",
+        "ipa": "/hæŋ/",
+        "meaning": "висеть",
+        "example": "Let it hang here.",
+        "example_ru": "Пусть это висит здесь."
+      },
+      {
+        "word": "hung",
+        "ipa": "/hʌŋ/",
+        "meaning": "висел",
+        "example": "A coat hung by the door.",
+        "example_ru": "У двери висело пальто."
+      },
+      {
+        "word": "hung",
+        "ipa": "/hʌŋ/",
+        "meaning": "висит",
+        "example": "It has hung here for years.",
+        "example_ru": "Это висит здесь уже много лет."
+      }
+    ]
+  },
+  {
+    "translation": "иметь",
+    "forms": [
+      {
+        "word": "have",
+        "ipa": "/hæv/",
+        "meaning": "иметь",
+        "example": "I have a dog.",
+        "example_ru": "У меня есть собака."
+      },
+      {
+        "word": "had",
+        "ipa": "/hæd/",
+        "meaning": "имел",
+        "example": "I had a cat as a child.",
+        "example_ru": "В детстве у меня был кот."
+      },
+      {
+        "word": "had",
+        "ipa": "/hæd/",
+        "meaning": "у меня есть",
+        "example": "I have had this bike for years.",
+        "example_ru": "Этот велосипед у меня уже много лет."
+      }
+    ]
+  },
+  {
+    "translation": "слышать",
+    "forms": [
+      {
+        "word": "hear",
+        "ipa": "/hɪə/",
+        "meaning": "слышать",
+        "example": "I can hear music.",
+        "example_ru": "Я слышу музыку."
+      },
+      {
+        "word": "heard",
+        "ipa": "/hɜːd/",
+        "meaning": "услышал",
+        "example": "I heard a noise.",
+        "example_ru": "Я услышал шум."
+      },
+      {
+        "word": "heard",
+        "ipa": "/hɜːd/",
+        "meaning": "слышал",
+        "example": "I have heard this song before.",
+        "example_ru": "Я уже слышал эту песню."
+      }
+    ]
+  },
+  {
+    "translation": "прятать",
+    "forms": [
+      {
+        "word": "hide",
+        "ipa": "/haɪd/",
+        "meaning": "прятать",
+        "example": "Hide the gift.",
+        "example_ru": "Спрячь подарок."
+      },
+      {
+        "word": "hid",
+        "ipa": "/hɪd/",
+        "meaning": "спрятал",
+        "example": "He hid the key.",
+        "example_ru": "Он спрятал ключ."
+      },
+      {
+        "word": "hidden",
+        "ipa": "/ˈhɪdən/",
+        "meaning": "спрятал",
+        "example": "He has hidden the gift.",
+        "example_ru": "Он спрятал подарок."
+      }
+    ]
+  },
+  {
+    "translation": "ударять",
+    "forms": [
+      {
+        "word": "hit",
+        "ipa": "/hɪt/",
+        "meaning": "ударять",
+        "example": "Try to hit the target.",
+        "example_ru": "Попробуй попасть в цель."
+      },
+      {
+        "word": "hit",
+        "ipa": "/hɪt/",
+        "meaning": "ударил",
+        "example": "The ball hit me yesterday.",
+        "example_ru": "Вчера мяч попал в меня."
+      },
+      {
+        "word": "hit",
+        "ipa": "/hɪt/",
+        "meaning": "ударился",
+        "example": "The ball has hit the window.",
+        "example_ru": "Мяч ударился об окно."
+      }
+    ]
+  },
+  {
+    "translation": "держать",
+    "forms": [
+      {
+        "word": "hold",
+        "ipa": "/həʊld/",
+        "meaning": "держать",
+        "example": "Hold my hand.",
+        "example_ru": "Держи меня за руку."
+      },
+      {
+        "word": "held",
+        "ipa": "/held/",
+        "meaning": "держал",
+        "example": "He held the door open.",
+        "example_ru": "Он придержал дверь."
+      },
+      {
+        "word": "held",
+        "ipa": "/held/",
+        "meaning": "держал",
+        "example": "I have held a snake before.",
+        "example_ru": "Я уже держал змею в руках."
+      }
+    ]
+  },
+  {
+    "translation": "причинять боль",
+    "forms": [
+      {
+        "word": "hurt",
+        "ipa": "/hɜːt/",
+        "meaning": "причинять боль",
+        "example": "Words can hurt.",
+        "example_ru": "Слова могут ранить."
+      },
+      {
+        "word": "hurt",
+        "ipa": "/hɜːt/",
+        "meaning": "причинил боль",
+        "example": "I hurt my arm yesterday.",
+        "example_ru": "Вчера я повредил руку."
+      },
+      {
+        "word": "hurt",
+        "ipa": "/hɜːt/",
+        "meaning": "повредил",
+        "example": "I have hurt my knee.",
+        "example_ru": "Я повредил колено."
+      }
+    ]
+  },
+  {
+    "translation": "хранить",
+    "forms": [
+      {
+        "word": "keep",
+        "ipa": "/kiːp/",
+        "meaning": "хранить",
+        "example": "Keep this letter.",
+        "example_ru": "Сохрани это письмо."
+      },
+      {
+        "word": "kept",
+        "ipa": "/kept/",
+        "meaning": "хранил",
+        "example": "She kept my secret.",
+        "example_ru": "Она сохранила мой секрет."
+      },
+      {
+        "word": "kept",
+        "ipa": "/kept/",
+        "meaning": "сохранила",
+        "example": "She has kept all my letters.",
+        "example_ru": "Она сохранила все мои письма."
+      }
+    ]
+  },
+  {
+    "translation": "знать",
+    "forms": [
+      {
+        "word": "know",
+        "ipa": "/nəʊ/",
+        "meaning": "знать",
+        "example": "I know the answer.",
+        "example_ru": "Я знаю ответ."
+      },
+      {
+        "word": "knew",
+        "ipa": "/njuː/",
+        "meaning": "знал",
+        "example": "She knew the way.",
+        "example_ru": "Она знала дорогу."
+      },
+      {
+        "word": "known",
+        "ipa": "/nəʊn/",
+        "meaning": "знаю",
+        "example": "I have known him for years.",
+        "example_ru": "Я знаю его много лет."
+      }
+    ]
+  },
+  {
+    "translation": "класть",
+    "forms": [
+      {
+        "word": "lay",
+        "ipa": "/leɪ/",
+        "meaning": "класть",
+        "example": "Lay the book on the desk.",
+        "example_ru": "Положи книгу на стол."
+      },
+      {
+        "word": "laid",
+        "ipa": "/leɪd/",
+        "meaning": "положил",
+        "example": "He laid the baby down.",
+        "example_ru": "Он уложил малыша."
+      },
+      {
+        "word": "laid",
+        "ipa": "/leɪd/",
+        "meaning": "положила",
+        "example": "She has laid the keys on the desk.",
+        "example_ru": "Она положила ключи на стол."
+      }
+    ]
+  },
+  {
+    "translation": "вести",
+    "forms": [
+      {
+        "word": "lead",
+        "ipa": "/liːd/",
+        "meaning": "вести",
+        "example": "You can lead the way.",
+        "example_ru": "Ты можешь идти впереди."
+      },
+      {
+        "word": "led",
+        "ipa": "/led/",
+        "meaning": "вёл",
+        "example": "She led us to the exit.",
+        "example_ru": "Она вывела нас к выходу."
+      },
+      {
+        "word": "led",
+        "ipa": "/led/",
+        "meaning": "привёл",
+        "example": "He has led us to the river.",
+        "example_ru": "Он привёл нас к реке."
+      }
+    ]
+  },
+  {
+    "translation": "уходить, оставлять",
+    "forms": [
+      {
+        "word": "leave",
+        "ipa": "/liːv/",
+        "meaning": "уходить, оставлять",
+        "example": "I need to leave.",
+        "example_ru": "Мне нужно уйти."
+      },
+      {
+        "word": "left",
+        "ipa": "/left/",
+        "meaning": "ушёл, оставил",
+        "example": "He left early.",
+        "example_ru": "Он ушёл рано."
+      },
+      {
+        "word": "left",
+        "ipa": "/left/",
+        "meaning": "уехал",
+        "example": "The train has left.",
+        "example_ru": "Поезд уехал."
+      }
+    ]
+  },
+  {
+    "translation": "давать взаймы",
+    "forms": [
+      {
+        "word": "lend",
+        "ipa": "/lend/",
+        "meaning": "давать взаймы",
+        "example": "Can you lend me a pen?",
+        "example_ru": "Одолжишь мне ручку?"
+      },
+      {
+        "word": "lent",
+        "ipa": "/lent/",
+        "meaning": "дал взаймы",
+        "example": "I lent him my bike.",
+        "example_ru": "Я одолжил ему велосипед."
+      },
+      {
+        "word": "lent",
+        "ipa": "/lent/",
+        "meaning": "одолжил",
+        "example": "I have lent him some money.",
+        "example_ru": "Я одолжил ему денег."
+      }
+    ]
+  },
+  {
+    "translation": "позволять",
+    "forms": [
+      {
+        "word": "let",
+        "ipa": "/let/",
+        "meaning": "позволять",
+        "example": "Let me try.",
+        "example_ru": "Дай мне попробовать."
+      },
+      {
+        "word": "let",
+        "ipa": "/let/",
+        "meaning": "позволил",
+        "example": "They let us in yesterday.",
+        "example_ru": "Вчера нас впустили."
+      },
+      {
+        "word": "let",
+        "ipa": "/let/",
+        "meaning": "разрешили",
+        "example": "They have let us in.",
+        "example_ru": "Они разрешили нам войти."
+      }
+    ]
+  },
+  {
+    "translation": "лежать",
+    "forms": [
+      {
+        "word": "lie",
+        "ipa": "/laɪ/",
+        "meaning": "лежать",
+        "example": "I want to lie down.",
+        "example_ru": "Я хочу прилечь."
+      },
+      {
+        "word": "lay",
+        "ipa": "/leɪ/",
+        "meaning": "лежал",
+        "example": "He lay on the grass.",
+        "example_ru": "Он лежал на траве."
+      },
+      {
+        "word": "lain",
+        "ipa": "/leɪn/",
+        "meaning": "лежит",
+        "example": "The book has lain here for days.",
+        "example_ru": "Книга лежит здесь уже несколько дней."
+      }
+    ]
+  },
+  {
+    "translation": "терять",
+    "forms": [
+      {
+        "word": "lose",
+        "ipa": "/luːz/",
+        "meaning": "терять",
+        "example": "Don't lose your ticket.",
+        "example_ru": "Не потеряй билет."
+      },
+      {
+        "word": "lost",
+        "ipa": "/lɒst/",
+        "meaning": "потерял",
+        "example": "I lost my keys.",
+        "example_ru": "Я потерял ключи."
+      },
+      {
+        "word": "lost",
+        "ipa": "/lɒst/",
+        "meaning": "потерял",
+        "example": "I have lost my wallet.",
+        "example_ru": "Я потерял кошелёк."
+      }
+    ]
+  },
+  {
+    "translation": "делать, создавать",
+    "forms": [
+      {
+        "word": "make",
+        "ipa": "/meɪk/",
+        "meaning": "делать, создавать",
+        "example": "Let's make a cake.",
+        "example_ru": "Давай приготовим торт."
+      },
+      {
+        "word": "made",
+        "ipa": "/meɪd/",
+        "meaning": "сделал, создал",
+        "example": "I made a mistake.",
+        "example_ru": "Я допустил ошибку."
+      },
+      {
+        "word": "made",
+        "ipa": "/meɪd/",
+        "meaning": "приготовила",
+        "example": "She has made a cake.",
+        "example_ru": "Она приготовила торт."
+      }
+    ]
+  },
+  {
+    "translation": "означать",
+    "forms": [
+      {
+        "word": "mean",
+        "ipa": "/miːn/",
+        "meaning": "означать",
+        "example": "What does it mean?",
+        "example_ru": "Что это значит?"
+      },
+      {
+        "word": "meant",
+        "ipa": "/ment/",
+        "meaning": "означал",
+        "example": "I meant something else.",
+        "example_ru": "Я имел в виду другое."
+      },
+      {
+        "word": "meant",
+        "ipa": "/ment/",
+        "meaning": "значило",
+        "example": "This has meant a lot to me.",
+        "example_ru": "Для меня это много значило."
+      }
+    ]
+  },
+  {
+    "translation": "встречать",
+    "forms": [
+      {
+        "word": "meet",
+        "ipa": "/miːt/",
+        "meaning": "встречать",
+        "example": "Let's meet at noon.",
+        "example_ru": "Давай встретимся в полдень."
+      },
+      {
+        "word": "met",
+        "ipa": "/met/",
+        "meaning": "встретил",
+        "example": "We met at school.",
+        "example_ru": "Мы познакомились в школе."
+      },
+      {
+        "word": "met",
+        "ipa": "/met/",
+        "meaning": "встречались",
+        "example": "We have met before.",
+        "example_ru": "Мы уже встречались."
+      }
+    ]
+  },
+  {
+    "translation": "платить",
+    "forms": [
+      {
+        "word": "pay",
+        "ipa": "/peɪ/",
+        "meaning": "платить",
+        "example": "Can I pay by card?",
+        "example_ru": "Можно заплатить картой?"
+      },
+      {
+        "word": "paid",
+        "ipa": "/peɪd/",
+        "meaning": "заплатил",
+        "example": "She paid for lunch.",
+        "example_ru": "Она заплатила за обед."
+      },
+      {
+        "word": "paid",
+        "ipa": "/peɪd/",
+        "meaning": "оплатил",
+        "example": "I have paid the bill.",
+        "example_ru": "Я оплатил счёт."
+      }
+    ]
+  },
+  {
+    "translation": "класть, ставить",
+    "forms": [
+      {
+        "word": "put",
+        "ipa": "/pʊt/",
+        "meaning": "класть, ставить",
+        "example": "Put the cup here.",
+        "example_ru": "Поставь чашку сюда."
+      },
+      {
+        "word": "put",
+        "ipa": "/pʊt/",
+        "meaning": "положил, поставил",
+        "example": "I put it here yesterday.",
+        "example_ru": "Вчера я положил это сюда."
+      },
+      {
+        "word": "put",
+        "ipa": "/pʊt/",
+        "meaning": "поставил",
+        "example": "I have put the cups on the table.",
+        "example_ru": "Я поставил чашки на стол."
+      }
+    ]
+  },
+  {
+    "translation": "читать",
+    "forms": [
+      {
+        "word": "read",
+        "ipa": "/riːd/",
+        "meaning": "читать",
+        "example": "I like to read.",
+        "example_ru": "Я люблю читать."
+      },
+      {
+        "word": "read",
+        "ipa": "/red/",
+        "meaning": "прочитал",
+        "example": "I read it yesterday.",
+        "example_ru": "Я прочитал это вчера."
+      },
+      {
+        "word": "read",
+        "ipa": "/red/",
+        "meaning": "прочитал",
+        "example": "I have read this book twice.",
+        "example_ru": "Я дважды прочитал эту книгу."
+      }
+    ]
+  },
+  {
+    "translation": "ездить верхом",
+    "forms": [
+      {
+        "word": "ride",
+        "ipa": "/raɪd/",
+        "meaning": "ездить верхом",
+        "example": "I can ride a horse.",
+        "example_ru": "Я умею ездить верхом."
+      },
+      {
+        "word": "rode",
+        "ipa": "/rəʊd/",
+        "meaning": "ехал верхом",
+        "example": "He rode a horse.",
+        "example_ru": "Он ехал верхом на лошади."
+      },
+      {
+        "word": "ridden",
+        "ipa": "/ˈrɪdən/",
+        "meaning": "ездил верхом",
+        "example": "I have ridden a horse before.",
+        "example_ru": "Я уже ездил верхом на лошади."
+      }
+    ]
+  },
+  {
+    "translation": "звонить",
+    "forms": [
+      {
+        "word": "ring",
+        "ipa": "/rɪŋ/",
+        "meaning": "звонить",
+        "example": "Please ring me later.",
+        "example_ru": "Позвони мне позже."
+      },
+      {
+        "word": "rang",
+        "ipa": "/ræŋ/",
+        "meaning": "позвонил",
+        "example": "She rang me at six.",
+        "example_ru": "Она позвонила мне в шесть."
+      },
+      {
+        "word": "rung",
+        "ipa": "/rʌŋ/",
+        "meaning": "позвонила",
+        "example": "She has rung me twice.",
+        "example_ru": "Она дважды мне позвонила."
+      }
+    ]
+  },
+  {
+    "translation": "подниматься",
+    "forms": [
+      {
+        "word": "rise",
+        "ipa": "/raɪz/",
+        "meaning": "подниматься",
+        "example": "Prices can rise.",
+        "example_ru": "Цены могут вырасти."
+      },
+      {
+        "word": "rose",
+        "ipa": "/rəʊz/",
+        "meaning": "поднялся",
+        "example": "The sun rose at six.",
+        "example_ru": "Солнце взошло в шесть."
+      },
+      {
+        "word": "risen",
+        "ipa": "/ˈrɪzən/",
+        "meaning": "взошло",
+        "example": "The sun has risen.",
+        "example_ru": "Солнце взошло."
+      }
+    ]
+  },
+  {
+    "translation": "бегать",
+    "forms": [
+      {
+        "word": "run",
+        "ipa": "/rʌn/",
+        "meaning": "бегать",
+        "example": "I can run fast.",
+        "example_ru": "Я умею быстро бегать."
+      },
+      {
+        "word": "ran",
+        "ipa": "/ræn/",
+        "meaning": "бежал",
+        "example": "He ran home.",
+        "example_ru": "Он побежал домой."
+      },
+      {
+        "word": "run",
+        "ipa": "/rʌn/",
+        "meaning": "пробежал",
+        "example": "He has run five kilometres.",
+        "example_ru": "Он пробежал пять километров."
+      }
+    ]
+  },
+  {
+    "translation": "сказать",
+    "forms": [
+      {
+        "word": "say",
+        "ipa": "/seɪ/",
+        "meaning": "сказать",
+        "example": "Say it again.",
+        "example_ru": "Скажи это ещё раз."
+      },
+      {
+        "word": "said",
+        "ipa": "/sed/",
+        "meaning": "сказал",
+        "example": "She said hello.",
+        "example_ru": "Она поздоровалась."
+      },
+      {
+        "word": "said",
+        "ipa": "/sed/",
+        "meaning": "сказал",
+        "example": "I have said enough.",
+        "example_ru": "Я сказал достаточно."
+      }
+    ]
+  },
+  {
+    "translation": "видеть",
+    "forms": [
+      {
+        "word": "see",
+        "ipa": "/siː/",
+        "meaning": "видеть",
+        "example": "I can see the sea.",
+        "example_ru": "Я вижу море."
+      },
+      {
+        "word": "saw",
+        "ipa": "/sɔː/",
+        "meaning": "увидел",
+        "example": "I saw a fox.",
+        "example_ru": "Я увидел лису."
+      },
+      {
+        "word": "seen",
+        "ipa": "/siːn/",
+        "meaning": "смотрели",
+        "example": "We have seen this film.",
+        "example_ru": "Мы смотрели этот фильм."
+      }
+    ]
+  },
+  {
+    "translation": "продавать",
+    "forms": [
+      {
+        "word": "sell",
+        "ipa": "/sel/",
+        "meaning": "продавать",
+        "example": "I want to sell my car.",
+        "example_ru": "Я хочу продать машину."
+      },
+      {
+        "word": "sold",
+        "ipa": "/səʊld/",
+        "meaning": "продал",
+        "example": "They sold their house.",
+        "example_ru": "Они продали дом."
+      },
+      {
+        "word": "sold",
+        "ipa": "/səʊld/",
+        "meaning": "продали",
+        "example": "They have sold their car.",
+        "example_ru": "Они продали машину."
+      }
+    ]
+  },
+  {
+    "translation": "отправлять",
+    "forms": [
+      {
+        "word": "send",
+        "ipa": "/send/",
+        "meaning": "отправлять",
+        "example": "Send me a photo.",
+        "example_ru": "Пришли мне фото."
+      },
+      {
+        "word": "sent",
+        "ipa": "/sent/",
+        "meaning": "отправил",
+        "example": "I sent a message.",
+        "example_ru": "Я отправил сообщение."
+      },
+      {
+        "word": "sent",
+        "ipa": "/sent/",
+        "meaning": "отправил",
+        "example": "I have sent the email.",
+        "example_ru": "Я отправил письмо."
+      }
+    ]
+  },
+  {
+    "translation": "устанавливать",
+    "forms": [
+      {
+        "word": "set",
+        "ipa": "/set/",
+        "meaning": "устанавливать",
+        "example": "Set the alarm for six.",
+        "example_ru": "Поставь будильник на шесть."
+      },
+      {
+        "word": "set",
+        "ipa": "/set/",
+        "meaning": "установил",
+        "example": "I set it last night.",
+        "example_ru": "Я установил его вчера вечером."
+      },
+      {
+        "word": "set",
+        "ipa": "/set/",
+        "meaning": "поставил",
+        "example": "I have set the alarm.",
+        "example_ru": "Я поставил будильник."
+      }
+    ]
+  },
+  {
+    "translation": "трясти",
+    "forms": [
+      {
+        "word": "shake",
+        "ipa": "/ʃeɪk/",
+        "meaning": "трясти",
+        "example": "Shake the bottle.",
+        "example_ru": "Встряхни бутылку."
+      },
+      {
+        "word": "shook",
+        "ipa": "/ʃʊk/",
+        "meaning": "тряс",
+        "example": "We shook hands.",
+        "example_ru": "Мы пожали друг другу руки."
+      },
+      {
+        "word": "shaken",
+        "ipa": "/ˈʃeɪkən/",
+        "meaning": "встряхнул",
+        "example": "He has shaken the bottle.",
+        "example_ru": "Он встряхнул бутылку."
+      }
+    ]
+  },
+  {
+    "translation": "сиять",
+    "forms": [
+      {
+        "word": "shine",
+        "ipa": "/ʃaɪn/",
+        "meaning": "сиять",
+        "example": "Stars shine at night.",
+        "example_ru": "Звёзды сияют ночью."
+      },
+      {
+        "word": "shone",
+        "ipa": "/ʃɒn/",
+        "meaning": "сиял",
+        "example": "The sun shone brightly.",
+        "example_ru": "Солнце ярко светило."
+      },
+      {
+        "word": "shone",
+        "ipa": "/ʃɒn/",
+        "meaning": "светило",
+        "example": "The sun has shone all day.",
+        "example_ru": "Солнце светило весь день."
+      }
+    ]
+  },
+  {
+    "translation": "стрелять",
+    "forms": [
+      {
+        "word": "shoot",
+        "ipa": "/ʃuːt/",
+        "meaning": "стрелять",
+        "example": "He can shoot well.",
+        "example_ru": "Он умеет метко стрелять."
+      },
+      {
+        "word": "shot",
+        "ipa": "/ʃɒt/",
+        "meaning": "стрелял",
+        "example": "He shot at the target.",
+        "example_ru": "Он выстрелил в мишень."
+      },
+      {
+        "word": "shot",
+        "ipa": "/ʃɒt/",
+        "meaning": "стрелял",
+        "example": "I have never shot a gun.",
+        "example_ru": "Я никогда не стрелял из оружия."
+      }
+    ]
+  },
+  {
+    "translation": "показывать",
+    "forms": [
+      {
+        "word": "show",
+        "ipa": "/ʃəʊ/",
+        "meaning": "показывать",
+        "example": "Show me the way.",
+        "example_ru": "Покажи мне дорогу."
+      },
+      {
+        "word": "showed",
+        "ipa": "/ʃəʊd/",
+        "meaning": "показал",
+        "example": "She showed me a photo.",
+        "example_ru": "Она показала мне фото."
+      },
+      {
+        "word": "shown",
+        "ipa": "/ʃəʊn/",
+        "meaning": "показала",
+        "example": "She has shown us the garden.",
+        "example_ru": "Она показала нам сад."
+      }
+    ]
+  },
+  {
+    "translation": "закрывать",
+    "forms": [
+      {
+        "word": "shut",
+        "ipa": "/ʃʌt/",
+        "meaning": "закрывать",
+        "example": "Shut the window.",
+        "example_ru": "Закрой окно."
+      },
+      {
+        "word": "shut",
+        "ipa": "/ʃʌt/",
+        "meaning": "закрыл",
+        "example": "I shut the door last night.",
+        "example_ru": "Вчера вечером я закрыл дверь."
+      },
+      {
+        "word": "shut",
+        "ipa": "/ʃʌt/",
+        "meaning": "закрыл",
+        "example": "I have shut the door.",
+        "example_ru": "Я закрыл дверь."
+      }
+    ]
+  },
+  {
+    "translation": "петь",
+    "forms": [
+      {
+        "word": "sing",
+        "ipa": "/sɪŋ/",
+        "meaning": "петь",
+        "example": "I love to sing.",
+        "example_ru": "Я люблю петь."
+      },
+      {
+        "word": "sang",
+        "ipa": "/sæŋ/",
+        "meaning": "пел",
+        "example": "She sang a song.",
+        "example_ru": "Она спела песню."
+      },
+      {
+        "word": "sung",
+        "ipa": "/sʌŋ/",
+        "meaning": "пели",
+        "example": "We have sung this song before.",
+        "example_ru": "Мы уже пели эту песню."
+      }
+    ]
+  },
+  {
+    "translation": "тонуть",
+    "forms": [
+      {
+        "word": "sink",
+        "ipa": "/sɪŋk/",
+        "meaning": "тонуть",
+        "example": "Stones sink in water.",
+        "example_ru": "Камни тонут в воде."
+      },
+      {
+        "word": "sank",
+        "ipa": "/sæŋk/",
+        "meaning": "затонул",
+        "example": "The ship sank at night.",
+        "example_ru": "Корабль затонул ночью."
+      },
+      {
+        "word": "sunk",
+        "ipa": "/sʌŋk/",
+        "meaning": "затонула",
+        "example": "The boat has sunk.",
+        "example_ru": "Лодка затонула."
+      }
+    ]
+  },
+  {
+    "translation": "сидеть",
+    "forms": [
+      {
+        "word": "sit",
+        "ipa": "/sɪt/",
+        "meaning": "сидеть",
+        "example": "Please sit down.",
+        "example_ru": "Пожалуйста, садись."
+      },
+      {
+        "word": "sat",
+        "ipa": "/sæt/",
+        "meaning": "сидел",
+        "example": "We sat by the window.",
+        "example_ru": "Мы сидели у окна."
+      },
+      {
+        "word": "sat",
+        "ipa": "/sæt/",
+        "meaning": "сижу",
+        "example": "I have sat here for an hour.",
+        "example_ru": "Я сижу здесь уже час."
+      }
+    ]
+  },
+  {
+    "translation": "спать",
+    "forms": [
+      {
+        "word": "sleep",
+        "ipa": "/sliːp/",
+        "meaning": "спать",
+        "example": "I need to sleep.",
+        "example_ru": "Мне нужно поспать."
+      },
+      {
+        "word": "slept",
+        "ipa": "/slept/",
+        "meaning": "спал",
+        "example": "I slept well.",
+        "example_ru": "Я хорошо спал."
+      },
+      {
+        "word": "slept",
+        "ipa": "/slept/",
+        "meaning": "поспал",
+        "example": "The baby has slept well.",
+        "example_ru": "Малыш хорошо поспал."
+      }
+    ]
+  },
+  {
+    "translation": "говорить",
+    "forms": [
+      {
+        "word": "speak",
+        "ipa": "/spiːk/",
+        "meaning": "говорить",
+        "example": "I can speak English.",
+        "example_ru": "Я умею говорить по-английски."
+      },
+      {
+        "word": "spoke",
+        "ipa": "/spəʊk/",
+        "meaning": "говорил",
+        "example": "We spoke yesterday.",
+        "example_ru": "Мы разговаривали вчера."
+      },
+      {
+        "word": "spoken",
+        "ipa": "/ˈspəʊkən/",
+        "meaning": "поговорил",
+        "example": "I have spoken to the teacher.",
+        "example_ru": "Я поговорил с учителем."
+      }
+    ]
+  },
+  {
+    "translation": "тратить, проводить время",
+    "forms": [
+      {
+        "word": "spend",
+        "ipa": "/spend/",
+        "meaning": "тратить, проводить время",
+        "example": "Don't spend it all.",
+        "example_ru": "Не трать всё."
+      },
+      {
+        "word": "spent",
+        "ipa": "/spent/",
+        "meaning": "потратил, провёл",
+        "example": "We spent a day in Rome.",
+        "example_ru": "Мы провели день в Риме."
+      },
+      {
+        "word": "spent",
+        "ipa": "/spent/",
+        "meaning": "провели",
+        "example": "We have spent a week here.",
+        "example_ru": "Мы провели здесь неделю."
+      }
+    ]
+  },
+  {
+    "translation": "стоять",
+    "forms": [
+      {
+        "word": "stand",
+        "ipa": "/stænd/",
+        "meaning": "стоять",
+        "example": "Stand next to me.",
+        "example_ru": "Встань рядом со мной."
+      },
+      {
+        "word": "stood",
+        "ipa": "/stʊd/",
+        "meaning": "стоял",
+        "example": "He stood by the door.",
+        "example_ru": "Он стоял у двери."
+      },
+      {
+        "word": "stood",
+        "ipa": "/stʊd/",
+        "meaning": "стоит",
+        "example": "The house has stood here for years.",
+        "example_ru": "Дом стоит здесь много лет."
+      }
+    ]
+  },
+  {
+    "translation": "красть",
+    "forms": [
+      {
+        "word": "steal",
+        "ipa": "/stiːl/",
+        "meaning": "красть",
+        "example": "Don't steal.",
+        "example_ru": "Не воруй."
+      },
+      {
+        "word": "stole",
+        "ipa": "/stəʊl/",
+        "meaning": "украл",
+        "example": "Someone stole my bag.",
+        "example_ru": "Кто-то украл мою сумку."
+      },
+      {
+        "word": "stolen",
+        "ipa": "/ˈstəʊlən/",
+        "meaning": "украл",
+        "example": "Someone has stolen my bike.",
+        "example_ru": "Кто-то украл мой велосипед."
+      }
+    ]
+  },
+  {
+    "translation": "плавать",
+    "forms": [
+      {
+        "word": "swim",
+        "ipa": "/swɪm/",
+        "meaning": "плавать",
+        "example": "I can swim.",
+        "example_ru": "Я умею плавать."
+      },
+      {
+        "word": "swam",
+        "ipa": "/swæm/",
+        "meaning": "плавал",
+        "example": "We swam in the lake.",
+        "example_ru": "Мы плавали в озере."
+      },
+      {
+        "word": "swum",
+        "ipa": "/swʌm/",
+        "meaning": "плавал",
+        "example": "I have swum in the ocean.",
+        "example_ru": "Я плавал в океане."
+      }
+    ]
+  },
+  {
+    "translation": "брать",
+    "forms": [
+      {
+        "word": "take",
+        "ipa": "/teɪk/",
+        "meaning": "брать",
+        "example": "Take an umbrella.",
+        "example_ru": "Возьми зонт."
+      },
+      {
+        "word": "took",
+        "ipa": "/tʊk/",
+        "meaning": "взял",
+        "example": "She took my hand.",
+        "example_ru": "Она взяла меня за руку."
+      },
+      {
+        "word": "taken",
+        "ipa": "/ˈteɪkən/",
+        "meaning": "взяла",
+        "example": "She has taken my pen.",
+        "example_ru": "Она взяла мою ручку."
+      }
+    ]
+  },
+  {
+    "translation": "обучать",
+    "forms": [
+      {
+        "word": "teach",
+        "ipa": "/tiːtʃ/",
+        "meaning": "обучать",
+        "example": "Can you teach me?",
+        "example_ru": "Ты можешь меня научить?"
+      },
+      {
+        "word": "taught",
+        "ipa": "/tɔːt/",
+        "meaning": "обучал",
+        "example": "He taught us maths.",
+        "example_ru": "Он преподавал нам математику."
+      },
+      {
+        "word": "taught",
+        "ipa": "/tɔːt/",
+        "meaning": "научил",
+        "example": "He has taught me to swim.",
+        "example_ru": "Он научил меня плавать."
+      }
+    ]
+  },
+  {
+    "translation": "рвать",
+    "forms": [
+      {
+        "word": "tear",
+        "ipa": "/teə/",
+        "meaning": "рвать",
+        "example": "Don't tear the page.",
+        "example_ru": "Не порви страницу."
+      },
+      {
+        "word": "tore",
+        "ipa": "/tɔː/",
+        "meaning": "порвал",
+        "example": "I tore the paper.",
+        "example_ru": "Я порвал бумагу."
+      },
+      {
+        "word": "torn",
+        "ipa": "/tɔːn/",
+        "meaning": "порвал",
+        "example": "I have torn my shirt.",
+        "example_ru": "Я порвал рубашку."
+      }
+    ]
+  },
+  {
+    "translation": "рассказывать",
+    "forms": [
+      {
+        "word": "tell",
+        "ipa": "/tel/",
+        "meaning": "рассказывать",
+        "example": "Tell me a story.",
+        "example_ru": "Расскажи мне историю."
+      },
+      {
+        "word": "told",
+        "ipa": "/təʊld/",
+        "meaning": "рассказал",
+        "example": "She told me the truth.",
+        "example_ru": "Она сказала мне правду."
+      },
+      {
+        "word": "told",
+        "ipa": "/təʊld/",
+        "meaning": "рассказала",
+        "example": "She has told us a story.",
+        "example_ru": "Она рассказала нам историю."
+      }
+    ]
+  },
+  {
+    "translation": "думать",
+    "forms": [
+      {
+        "word": "think",
+        "ipa": "/θɪŋk/",
+        "meaning": "думать",
+        "example": "I need to think.",
+        "example_ru": "Мне нужно подумать."
+      },
+      {
+        "word": "thought",
+        "ipa": "/θɔːt/",
+        "meaning": "думал",
+        "example": "I thought about you.",
+        "example_ru": "Я думал о тебе."
+      },
+      {
+        "word": "thought",
+        "ipa": "/θɔːt/",
+        "meaning": "подумал",
+        "example": "I have thought about it.",
+        "example_ru": "Я подумал об этом."
+      }
+    ]
+  },
+  {
+    "translation": "бросать",
+    "forms": [
+      {
+        "word": "throw",
+        "ipa": "/θrəʊ/",
+        "meaning": "бросать",
+        "example": "Throw me the ball.",
+        "example_ru": "Брось мне мяч."
+      },
+      {
+        "word": "threw",
+        "ipa": "/θruː/",
+        "meaning": "бросил",
+        "example": "He threw a stone.",
+        "example_ru": "Он бросил камень."
+      },
+      {
+        "word": "thrown",
+        "ipa": "/θrəʊn/",
+        "meaning": "бросил",
+        "example": "He has thrown the ball.",
+        "example_ru": "Он бросил мяч."
+      }
+    ]
+  },
+  {
+    "translation": "понимать",
+    "forms": [
+      {
+        "word": "understand",
+        "ipa": "/ˌʌndəˈstænd/",
+        "meaning": "понимать",
+        "example": "I understand you.",
+        "example_ru": "Я тебя понимаю."
+      },
+      {
+        "word": "understood",
+        "ipa": "/ˌʌndəˈstʊd/",
+        "meaning": "понял",
+        "example": "She understood the joke.",
+        "example_ru": "Она поняла шутку."
+      },
+      {
+        "word": "understood",
+        "ipa": "/ˌʌndəˈstʊd/",
+        "meaning": "понял",
+        "example": "I have finally understood the rule.",
+        "example_ru": "Я наконец понял правило."
+      }
+    ]
+  },
+  {
+    "translation": "просыпаться",
+    "forms": [
+      {
+        "word": "wake",
+        "ipa": "/weɪk/",
+        "meaning": "просыпаться",
+        "example": "I wake up early.",
+        "example_ru": "Я рано просыпаюсь."
+      },
+      {
+        "word": "woke",
+        "ipa": "/wəʊk/",
+        "meaning": "проснулся",
+        "example": "I woke up at seven.",
+        "example_ru": "Я проснулся в семь."
+      },
+      {
+        "word": "woken",
+        "ipa": "/ˈwəʊkən/",
+        "meaning": "проснулся",
+        "example": "The baby has woken up.",
+        "example_ru": "Малыш проснулся."
+      }
+    ]
+  },
+  {
+    "translation": "носить одежду",
+    "forms": [
+      {
+        "word": "wear",
+        "ipa": "/weə/",
+        "meaning": "носить одежду",
+        "example": "I wear glasses.",
+        "example_ru": "Я ношу очки."
+      },
+      {
+        "word": "wore",
+        "ipa": "/wɔː/",
+        "meaning": "носил",
+        "example": "She wore a red dress.",
+        "example_ru": "На ней было красное платье."
+      },
+      {
+        "word": "worn",
+        "ipa": "/wɔːn/",
+        "meaning": "надевал",
+        "example": "I have worn this coat twice.",
+        "example_ru": "Я надевал это пальто дважды."
+      }
+    ]
+  },
+  {
+    "translation": "побеждать",
+    "forms": [
+      {
+        "word": "win",
+        "ipa": "/wɪn/",
+        "meaning": "побеждать",
+        "example": "We can win.",
+        "example_ru": "Мы можем победить."
+      },
+      {
+        "word": "won",
+        "ipa": "/wʌn/",
+        "meaning": "победил",
+        "example": "Our team won.",
+        "example_ru": "Наша команда победила."
+      },
+      {
+        "word": "won",
+        "ipa": "/wʌn/",
+        "meaning": "выиграла",
+        "example": "Our team has won the match.",
+        "example_ru": "Наша команда выиграла матч."
+      }
+    ]
+  },
+  {
+    "translation": "писать",
+    "forms": [
+      {
+        "word": "write",
+        "ipa": "/raɪt/",
+        "meaning": "писать",
+        "example": "I like to write.",
+        "example_ru": "Я люблю писать."
+      },
+      {
+        "word": "wrote",
+        "ipa": "/rəʊt/",
+        "meaning": "написал",
+        "example": "He wrote a letter.",
+        "example_ru": "Он написал письмо."
+      },
+      {
+        "word": "written",
+        "ipa": "/ˈrɪtən/",
+        "meaning": "написал",
+        "example": "I have written a letter.",
+        "example_ru": "Я написал письмо."
+      }
+    ]
+  }
+]

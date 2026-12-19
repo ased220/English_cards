@@ -1,0 +1,252 @@
+[
+  {
+    "word": "apple",
+    "ipa": "/ˈæpəl/",
+    "translation": "яблоко"
+  },
+  {
+    "word": "window",
+    "ipa": "/ˈwɪndəʊ/",
+    "translation": "окно"
+  },
+  {
+    "word": "garden",
+    "ipa": "/ˈɡɑːdən/",
+    "translation": "сад"
+  },
+  {
+    "word": "river",
+    "ipa": "/ˈrɪvə/",
+    "translation": "река"
+  },
+  {
+    "word": "pencil",
+    "ipa": "/ˈpensəl/",
+    "translation": "карандаш"
+  },
+  {
+    "word": "kitchen",
+    "ipa": "/ˈkɪtʃɪn/",
+    "translation": "кухня"
+  },
+  {
+    "word": "chair",
+    "ipa": "/tʃeə/",
+    "translation": "стул"
+  },
+  {
+    "word": "book",
+    "ipa": "/bʊk/",
+    "translation": "книга"
+  },
+  {
+    "word": "house",
+    "ipa": "/haʊs/",
+    "translation": "дом"
+  },
+  {
+    "word": "family",
+    "ipa": "/ˈfæməli/",
+    "translation": "семья"
+  },
+  {
+    "word": "friend",
+    "ipa": "/frend/",
+    "translation": "друг"
+  },
+  {
+    "word": "brother",
+    "ipa": "/ˈbrʌðə/",
+    "translation": "брат"
+  },
+  {
+    "word": "school",
+    "ipa": "/skuːl/",
+    "translation": "школа"
+  },
+  {
+    "word": "teacher",
+    "ipa": "/ˈtiːtʃə/",
+    "translation": "учитель"
+  },
+  {
+    "word": "bread",
+    "ipa": "/bred/",
+    "translation": "хлеб"
+  },
+  {
+    "word": "milk",
+    "ipa": "/mɪlk/",
+    "translation": "молоко"
+  },
+  {
+    "word": "water",
+    "ipa": "/ˈwɔːtə/",
+    "translation": "вода"
+  },
+  {
+    "word": "coffee",
+    "ipa": "/ˈkɒfi/",
+    "translation": "кофе"
+  },
+  {
+    "word": "breakfast",
+    "ipa": "/ˈbrekfəst/",
+    "translation": "завтрак"
+  },
+  {
+    "word": "street",
+    "ipa": "/striːt/",
+    "translation": "улица"
+  },
+  {
+    "word": "train",
+    "ipa": "/treɪn/",
+    "translation": "поезд"
+  },
+  {
+    "word": "airport",
+    "ipa": "/ˈeəpɔːt/",
+    "translation": "аэропорт"
+  },
+  {
+    "word": "ticket",
+    "ipa": "/ˈtɪkɪt/",
+    "translation": "билет"
+  },
+  {
+    "word": "money",
+    "ipa": "/ˈmʌni/",
+    "translation": "деньги"
+  },
+  {
+    "word": "phone",
+    "ipa": "/fəʊn/",
+    "translation": "телефон"
+  },
+  {
+    "word": "evening",
+    "ipa": "/ˈiːvnɪŋ/",
+    "translation": "вечер"
+  },
+  {
+    "word": "summer",
+    "ipa": "/ˈsʌmə/",
+    "translation": "лето"
+  },
+  {
+    "word": "winter",
+    "ipa": "/ˈwɪntə/",
+    "translation": "зима"
+  },
+  {
+    "word": "rain",
+    "ipa": "/reɪn/",
+    "translation": "дождь"
+  },
+  {
+    "word": "mountain",
+    "ipa": "/ˈmaʊntɪn/",
+    "translation": "гора"
+  },
+  {
+    "word": "beach",
+    "ipa": "/biːtʃ/",
+    "translation": "пляж"
+  },
+  {
+    "word": "door",
+    "ipa": "/dɔː/",
+    "translation": "дверь"
+  },
+  {
+    "word": "city",
+    "ipa": "/ˈsɪti/",
+    "translation": "город"
+  },
+  {
+    "word": "small",
+    "ipa": "/smɔːl/",
+    "translation": "маленький"
+  },
+  {
+    "word": "happy",
+    "ipa": "/ˈhæpi/",
+    "translation": "счастливый"
+  },
+  {
+    "word": "tired",
+    "ipa": "/taɪəd/",
+    "translation": "уставший"
+  },
+  {
+    "word": "hungry",
+    "ipa": "/ˈhʌŋɡri/",
+    "translation": "голодный"
+  },
+  {
+    "word": "beautiful",
+    "ipa": "/ˈbjuːtɪfəl/",
+    "translation": "красивый"
+  },
+  {
+    "word": "cold",
+    "ipa": "/kəʊld/",
+    "translation": "холодный"
+  },
+  {
+    "word": "easy",
+    "ipa": "/ˈiːzi/",
+    "translation": "лёгкий, простой"
+  },
+  {
+    "word": "open",
+    "ipa": "/ˈəʊpən/",
+    "translation": "открывать"
+  },
+  {
+    "word": "close",
+    "ipa": "/kləʊz/",
+    "translation": "закрывать"
+  },
+  {
+    "word": "listen",
+    "ipa": "/ˈlɪsən/",
+    "translation": "слушать"
+  },
+  {
+    "word": "learn",
+    "ipa": "/lɜːn/",
+    "translation": "учиться, изучать"
+  },
+  {
+    "word": "help",
+    "ipa": "/help/",
+    "translation": "помогать"
+  },
+  {
+    "word": "walk",
+    "ipa": "/wɔːk/",
+    "translation": "ходить пешком"
+  },
+  {
+    "word": "read",
+    "ipa": "/riːd/",
+    "translation": "читать"
+  },
+  {
+    "word": "write",
+    "ipa": "/raɪt/",
+    "translation": "писать"
+  },
+  {
+    "word": "work",
+    "ipa": "/wɜːk/",
+    "translation": "работать"
+  },
+  {
+    "word": "play",
+    "ipa": "/pleɪ/",
+    "translation": "играть"
+  }
+]
